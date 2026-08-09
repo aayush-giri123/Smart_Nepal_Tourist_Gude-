@@ -1,0 +1,6 @@
+{
+  "name": "Smart Nepal",
+  "description": "Smart Nepal Tourist Guide & Travel Companion: Your ultimate digital guide to Nepal with offline maps, emergency SOS, interactive budget planner, and custom AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

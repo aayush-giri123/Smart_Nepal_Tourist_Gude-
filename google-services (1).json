@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "191485004247",
+    "project_id": "smart-nepal-tourist-guide",
+    "storage_bucket": "smart-nepal-tourist-guide.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191485004247:android:195cdfd716d82ec8c16392",
+        "android_client_info": {
+          "package_name": "com.aistudio.smartnepal.wpknzq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeB9MMA1Cie1NOWAgjm3c3u_uyzTYp_JI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
